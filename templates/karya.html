@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- ================-->
+<!-- BAGIAN KARYA 01 -->
+<!-- ================-->
+<div class="portfolio-section">
+    <h1 class="section-title">Karya 01</h1>
+    
+    <!-- Ikon Panah -->
+    <svg class="arrow-icon" viewBox="0 0 100 100" fill="none" stroke="black" stroke-width="10">
+        <line x1="0" y1="0" x2="100" y2="0" />
+        <line x1="100" y1="0" x2="100" y2="100" />
+        <line x1="0" y1="100" x2="100" y2="0" />
+    </svg>
+
+    <h2 class="h4 fw-bold">karya 01</h2>
+    <p class="mb-4">Ini adalah hasil karya saya selama magang, saya bikin dengan teliti, memperhatikan detail kecil dan saya usahakan bikin semenarik mungkin.</p>
+
+    <div class="row">
+        <!-- Gambar Karya 01 - Gambar 1 -->
+        <div class="col-md-6 mb-4">
+            <img src="{{ url_for('static', filename='5.png') }}" class="img-fluid img-galeri" alt="Karya 1 Gambar 1">
+        </div>
+        
+        <!-- Gambar Karya 01 - Gambar 1 -->
+        <div class="col-md-6 mb-4">
+            <img src="{{ url_for('static', filename='omh.jpg') }}" class="img-fluid img-galeri" alt="Karya 1 Gambar 2">
+        </div>
+    </div>
+</div>
+
+<hr class="my-5">
+
+<!-- =================-->
+<!-- BAGIAN KARYA 02 -->
+<!-- ================ -->
+<div class="portfolio-section">
+    <h1 class="section-title">Karya 02</h1>
+    
+    <!-- Ikon Panah -->
+    <svg class="arrow-icon" viewBox="0 0 100 100" fill="none" stroke="black" stroke-width="10">
+        <line x1="0" y1="0" x2="100" y2="0" />
+        <line x1="100" y1="0" x2="100" y2="100" />
+        <line x1="0" y1="100" x2="100" y2="0" />
+    </svg>
+
+    <h2 class="h4 fw-bold">karya 02</h2>
+    <p class="mb-4">Ini hasil karya saya selama masih di kampus</p>
+
+    <div class="row">
+        <!-- Gambar Karya 02 - Gambar 1 -->
+        <div class="col-md-6 mb-4">
+            <img src="{{ url_for('static', filename='ds7.jpeg') }}" class="img-fluid img-galeri" alt="Karya 2 Gambar 1">
+        </div>
+        
+        <!-- Gambar Karya 02 - Gambar 2 -->
+        <div class="col-md-6 mb-4">
+            <img src="{{ url_for('static', filename='ds6.png') }}" class="img-fluid img-galeri" alt="Karya 2 Gambar 2">
+        </div>
+    </div>
+</div>
+{% endblock %}

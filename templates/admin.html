@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="portfolio-section" style="background-color: white; border-radius: 10px; padding: 40px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+    <h1 class="section-title">Dasbor Admin</h1>
+    <p class="lead text-muted">Ini adalah halaman pengelolaan data portofolio secara manual. Anda dapat mengubah angka dan teks di bawah ini melalui file <code>app.py</code>.</p>
+    
+    <div class="row mt-4">
+        <!-- Kotak Ringkasan Karya -->
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm border-0">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-muted">Total Karya</h5>
+                    <h2 class="display-5 fw-bold text-primary">{{ dasbor.total_karya }}</h2>
+                    <!-- Ini baris info yang baru ditambahkan -->
+                    <p class="text-muted small mb-3">{{ dasbor.info_karya }}</p>
+                    <a href="/karya" class="btn btn-outline-primary btn-sm">Lihat Karya</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kotak Ringkasan Keahlian -->
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm border-0">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-muted">Total Keahlian</h5>
+                    <h2 class="display-5 fw-bold text-success">{{ dasbor.total_keahlian }}</h2>
+                    <!-- Ini baris info yang baru ditambahkan -->
+                    <p class="text-muted small mb-3">{{ dasbor.info_keahlian }}</p>
+                    <a href="/keahlian" class="btn btn-outline-success btn-sm">Lihat Keahlian</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kotak Ringkasan Pengalaman -->
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm border-0">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-muted">Total Pengalaman</h5>
+                    <h2 class="display-5 fw-bold text-info">{{ dasbor.total_pengalaman }}</h2>
+                    <!-- Ini baris info yang baru ditambahkan -->
+                    <p class="text-muted small mb-3">{{ dasbor.info_pengalaman }}</p>
+                    <a href="/pengalaman" class="btn btn-outline-info btn-sm">Lihat Pengalaman</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="my-5">
+
+    <!-- Panduan Edit -->
+    <h3 class="h5 fw-bold mb-3">Panduan Pembaruan Data</h3>
+    <div class="alert alert-secondary">
+        <p class="mb-0">Karena sistem ini tidak menggunakan database dan CRUD, kami dapat mengubah teks, angka, atau menambah proyek langsung melalui kode editor (VS Code) pada file. anda juga bisa mengubah isi tabel<strong><code>app.py</code></strong>.</p>
+    </div>
+
+     <table class="table table-bordered mt-3 bg-white">
+        <thead class="table-dark">
+            <tr>
+                <th>Bagian</th>
+                <th>Keterangan</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Tentang Saya</td>
+                <td>Halo, saya Baron. Saya adalah seorang mahasiswa untuk saat ini. Saya lulusan SMK Muhammadiyah pakem lulus di 2025. Saya pernah berpengalaman magang sebagai desain iklan. Sekarang saya melanjutkan pendidikan di Kampus UNU Yogyakarta. Saya terkadang suka hal baru(hal yang saya minati). Saya bisa diajak kerja sama dalam belajar maupun berkembang, Saya juga terkadang suka negosiasi.</td>
+            </tr>
+            <tr>
+                <td>Pendidikan</td>
+                <td>Di SMK Muhammadiyah Pakem, Saya mulai mengenal dunia komputer Saya juga pernah mengikuti ekstrakulikuler Saya juga pernah mengikuti ekstrakulikuler Saya juga di ajarkan beberapa aplikasi office dan desain. Saya melanjutkan studi di Universitas Nahdlatul ulama Unruk mempelajari informatika secara formal. Selama kuliah saya mempelajari pemrograman web Mulai dari struktur, logika, bahasa pemrograman dan lainnya</td>
+            </tr>
+            <tr>
+                <td>Pengalaman</td>
+                <td>Saya pernah magang di perusahaan sebagai editing iklan. Saya juga bertanggung jawab atas pengembangan konsep desain iklan, pemilihan material, serta koordinasi dengan klien dan kontraktor agar hasil akhir. sesuai dengan visi yang diinginkan.</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+{% endblock %}

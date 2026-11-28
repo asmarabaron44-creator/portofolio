@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="portfolio-section text-center">
+    <h1 class="section-title">Hubungi Saya</h1>
+    <p class="lead mb-4">{{ data.tentang }}</p>
+    
+    <div class="my-4">
+        
+        <img src="{{ url_for('static', filename='baa.png', )}}" alt="Foto saya" class="img-fluid rounded" style="max-width: 300px;">
+    </div>
+
+    <div class="mt-4">
+        <h3 class="h5">{{ data.kontak.telepon }}</h3>
+        <h3 class="h5"><a href="mailto:{{ data.kontak.email }}" class="text-decoration-none text-dark">{{ data.kontak.email }}</a></h3>
+        <h3 class="h5">{{ data.kontak.instagram }}</h3>
+        <h3 class="h5"><a href="https://{{ data.kontak.website }}" class="text-decoration-none text-dark" target="_blank">{{ data.kontak.website }}</a></h3>
+    </div>
+</div>
+{% endblock %}

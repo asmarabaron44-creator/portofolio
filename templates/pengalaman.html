@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="portfolio-section">
+    {% for item in data.pengalaman %}
+    <div class="mb-5">
+        <svg class="arrow-icon" viewBox="0 0 100 100" fill="none" stroke="black" stroke-width="10">
+            <line x1="0" y1="0" x2="100" y2="0" />
+            <line x1="100" y1="0" x2="100" y2="100" />
+            <line x1="0" y1="100" x2="100" y2="0" />
+        </svg>
+        <p class="text-muted mb-1">{{ item.tahun }}</p>
+        <h2 class="h4 fw-bold">{{ item.posisi }}</h2>
+        <p>{{ item.deskripsi }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
